@@ -1,12 +1,5 @@
 [
   {
-    "generated_at": "2026-11-18T04:14:37Z",
-    "ratio": 87.0,
-    "up": 20,
-    "avg_ms": 1369,
-    "scope": "iranian-domestic-sites-and-apis"
-  },
-  {
     "generated_at": "2026-11-18T11:37:05Z",
     "ratio": 82.6,
     "up": 19,
@@ -501,6 +494,13 @@
     "ratio": 87.0,
     "up": 20,
     "avg_ms": 1271,
+    "scope": "iranian-domestic-sites-and-apis"
+  },
+  {
+    "generated_at": "2026-12-01T05:46:23Z",
+    "ratio": 87.0,
+    "up": 20,
+    "avg_ms": 1278,
     "scope": "iranian-domestic-sites-and-apis"
   }
 ]
