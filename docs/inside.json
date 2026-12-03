@@ -28,7 +28,7 @@
         },
         {
           "id": "github",
-          "score": 0.5,
+          "score": 0.0,
           "ok": true
         },
         {
@@ -38,6 +38,11 @@
         },
         {
           "id": "divar",
+          "score": 0.0,
+          "ok": true
+        },
+        {
+          "id": "digikala",
           "score": 0.0,
           "ok": true
         }
@@ -81,10 +86,15 @@
           "id": "divar",
           "score": 0.0,
           "ok": true
+        },
+        {
+          "id": "digikala",
+          "score": 0.0,
+          "ok": true
         }
       ]
     }
   ],
-  "generated_at": "2026-12-03T02:08:48Z",
+  "generated_at": "2026-12-03T18:05:49Z",
   "label": "پروب از داخل ایران"
 }
