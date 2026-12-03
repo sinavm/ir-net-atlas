@@ -79,3 +79,7 @@
 [Live Atlas](https://sinavm.github.io/ir-net-atlas/) · [GitHub](https://github.com/sinavm/ir-net-atlas) · [Telegram](https://t.me/sinavm)
 
 </div>
+
+## دامنه مجوز
+
+Apache License 2.0 فقط کد و مستندات اصیل نوشته‌شده توسط SiNAVM را پوشش می‌دهد. داده‌های اندازه‌گیری، رکوردهای دریافتی از ArvanCloud Radar یا OONI، نام‌ها و نشان‌های سرویس‌ها و هر داده شخص ثالث تابع شرایط و حقوق منبع مربوط هستند و این مجوز آن‌ها را دوباره مجوزدهی نمی‌کند.
