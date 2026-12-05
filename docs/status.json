@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T01:46:14Z",
+  "generated_at": "2026-12-05T07:40:32Z",
   "probe_from": "github-actions",
   "disclaimer": "Iranian sites and API endpoints are probed from outside Iran. This does not represent reachability from inside Iran.",
   "summary": {
@@ -7,13 +7,13 @@
     "down": 3,
     "total": 23,
     "ratio": 87.0,
-    "avg_ms": 1554
+    "avg_ms": 1442
   },
   "layers": {
     "domestic": {
       "up": 20,
       "down": 3,
-      "avg_ms": 1554,
+      "avg_ms": 1442,
       "ratio": 87.0
     }
   },
@@ -27,8 +27,8 @@
       "layer": "domestic",
       "ok": true,
       "status": 200,
-      "ms": 1206,
-      "dns_ms": 417,
+      "ms": 1102,
+      "dns_ms": 579,
       "quality": "slow",
       "error": null,
       "bytes": 256
@@ -41,8 +41,8 @@
       "layer": "domestic",
       "ok": true,
       "status": 307,
-      "ms": 2577,
-      "dns_ms": 433,
+      "ms": 3167,
+      "dns_ms": 533,
       "quality": "slow",
       "error": "http_307",
       "bytes": 0
@@ -55,8 +55,8 @@
       "layer": "domestic",
       "ok": true,
       "status": 200,
-      "ms": 1358,
-      "dns_ms": 2018,
+      "ms": 1292,
+      "dns_ms": 2576,
       "quality": "slow",
       "error": null,
       "bytes": 256
@@ -69,8 +69,8 @@
       "layer": "domestic",
       "ok": true,
       "status": 200,
-      "ms": 894,
-      "dns_ms": 427,
+      "ms": 2117,
+      "dns_ms": 281,
       "quality": "slow",
       "error": null,
       "bytes": 256
@@ -83,8 +83,8 @@
       "layer": "domestic",
       "ok": true,
       "status": 404,
-      "ms": 646,
-      "dns_ms": 206,
+      "ms": 429,
+      "dns_ms": 291,
       "quality": "ok",
       "error": "http_404",
       "bytes": 0
@@ -97,8 +97,8 @@
       "layer": "domestic",
       "ok": true,
       "status": 307,
-      "ms": 3549,
-      "dns_ms": 288,
+      "ms": 2904,
+      "dns_ms": 254,
       "quality": "slow",
       "error": "http_307",
       "bytes": 0
@@ -111,8 +111,8 @@
       "layer": "domestic",
       "ok": false,
       "status": 0,
-      "ms": 10703,
-      "dns_ms": 573,
+      "ms": 10594,
+      "dns_ms": 757,
       "quality": "down",
       "error": "TimeoutError",
       "bytes": 0
@@ -125,8 +125,8 @@
       "layer": "domestic",
       "ok": true,
       "status": 200,
-      "ms": 715,
-      "dns_ms": 294,
+      "ms": 642,
+      "dns_ms": 209,
       "quality": "ok",
       "error": null,
       "bytes": 256
@@ -139,8 +139,8 @@
       "layer": "domestic",
       "ok": true,
       "status": 403,
-      "ms": 427,
-      "dns_ms": 352,
+      "ms": 686,
+      "dns_ms": 301,
       "quality": "ok",
       "error": "http_403",
       "bytes": 0
@@ -153,8 +153,8 @@
       "layer": "domestic",
       "ok": true,
       "status": 200,
-      "ms": 1105,
-      "dns_ms": 32,
+      "ms": 1207,
+      "dns_ms": 57,
       "quality": "slow",
       "error": null,
       "bytes": 256
@@ -167,8 +167,8 @@
       "layer": "domestic",
       "ok": true,
       "status": 200,
-      "ms": 965,
-      "dns_ms": 41,
+      "ms": 851,
+      "dns_ms": 50,
       "quality": "slow",
       "error": null,
       "bytes": 256
@@ -181,8 +181,8 @@
       "layer": "domestic",
       "ok": true,
       "status": 200,
-      "ms": 680,
-      "dns_ms": 94,
+      "ms": 705,
+      "dns_ms": 32,
       "quality": "ok",
       "error": null,
       "bytes": 256
@@ -195,8 +195,8 @@
       "layer": "domestic",
       "ok": true,
       "status": 200,
-      "ms": 2810,
-      "dns_ms": 471,
+      "ms": 2398,
+      "dns_ms": 503,
       "quality": "slow",
       "error": null,
       "bytes": 256
@@ -209,9 +209,9 @@
       "layer": "domestic",
       "ok": true,
       "status": 403,
-      "ms": 2555,
-      "dns_ms": 382,
-      "quality": "slow",
+      "ms": 792,
+      "dns_ms": 527,
+      "quality": "ok",
       "error": "http_403",
       "bytes": 0
     },
@@ -223,8 +223,8 @@
       "layer": "domestic",
       "ok": true,
       "status": 200,
-      "ms": 1024,
-      "dns_ms": 50,
+      "ms": 1078,
+      "dns_ms": 33,
       "quality": "slow",
       "error": null,
       "bytes": 256
@@ -237,7 +237,7 @@
       "layer": "domestic",
       "ok": false,
       "status": 0,
-      "ms": 82,
+      "ms": 33,
       "dns_ms": null,
       "quality": "down",
       "error": "URLError",
@@ -251,8 +251,8 @@
       "layer": "domestic",
       "ok": true,
       "status": 200,
-      "ms": 1264,
-      "dns_ms": 338,
+      "ms": 1509,
+      "dns_ms": 229,
       "quality": "slow",
       "error": null,
       "bytes": 256
@@ -265,8 +265,8 @@
       "layer": "domestic",
       "ok": false,
       "status": 0,
-      "ms": 10469,
-      "dns_ms": 477,
+      "ms": 10393,
+      "dns_ms": 491,
       "quality": "down",
       "error": "URLError",
       "bytes": 0
@@ -279,8 +279,8 @@
       "layer": "domestic",
       "ok": true,
       "status": 200,
-      "ms": 3364,
-      "dns_ms": 482,
+      "ms": 3358,
+      "dns_ms": 403,
       "quality": "slow",
       "error": null,
       "bytes": 256
@@ -293,8 +293,8 @@
       "layer": "domestic",
       "ok": true,
       "status": 200,
-      "ms": 2029,
-      "dns_ms": 749,
+      "ms": 2036,
+      "dns_ms": 527,
       "quality": "slow",
       "error": null,
       "bytes": 256
@@ -307,9 +307,9 @@
       "layer": "domestic",
       "ok": true,
       "status": 200,
-      "ms": 884,
-      "dns_ms": 246,
-      "quality": "slow",
+      "ms": 735,
+      "dns_ms": 261,
+      "quality": "ok",
       "error": null,
       "bytes": 256
     },
@@ -321,8 +321,8 @@
       "layer": "domestic",
       "ok": true,
       "status": 200,
-      "ms": 353,
-      "dns_ms": 349,
+      "ms": 347,
+      "dns_ms": 566,
       "quality": "ok",
       "error": null,
       "bytes": 256
@@ -335,8 +335,8 @@
       "layer": "domestic",
       "ok": true,
       "status": 200,
-      "ms": 2686,
-      "dns_ms": 315,
+      "ms": 1490,
+      "dns_ms": 326,
       "quality": "slow",
       "error": null,
       "bytes": 256
