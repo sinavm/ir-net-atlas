@@ -40,6 +40,11 @@
           "id": "divar",
           "score": 0.0,
           "ok": true
+        },
+        {
+          "id": "digikala",
+          "score": 0.0,
+          "ok": true
         }
       ]
     },
@@ -90,6 +95,6 @@
       ]
     }
   ],
-  "generated_at": "2026-12-08T23:31:23Z",
+  "generated_at": "2026-12-09T00:06:31Z",
   "label": "پروب از داخل ایران"
 }
